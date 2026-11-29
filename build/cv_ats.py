@@ -42,29 +42,35 @@ def montar_blocos(d, chave_variante):
     b.append(("secao", "RESUMO PROFISSIONAL"))
     b.append(("texto", v["resumo"]))
 
-    b.append(("secao", "EXPERIENCIA PROFISSIONAL"))
+    b.append(("secao", "EXPERIÊNCIA PROFISSIONAL"))
     for exp in d["experiencia"]:
         b.append(("cargo_exp", exp["cargo"]))
         b.append(("empresa_exp", "%s | %s | %s" % (exp["empresa"], exp["local"], periodo(exp))))
         for item in exp["bullets"]:
             b.append(("bullet", item))
 
-    b.append(("secao", "FORMACAO ACADEMICA"))
+    if d.get("projetos_destaque"):
+        b.append(("secao", "CASES SELECIONADOS"))
+        b.append(("texto", "Portfólio completo em %s" % p["portfolio_curto"]))
+        for c in d["projetos_destaque"]:
+            b.append(("case", (c["nome"], c["linha"], c["url"])))
+
+    b.append(("secao", "COMPETÊNCIAS"))
+    for chave in v["competencias"]:
+        g = d["competencias"][chave]
+        b.append(("competencia", (g["titulo"], ", ".join(g["itens"]))))
+
+    b.append(("secao", "FORMAÇÃO ACADÊMICA"))
     for f in d["formacao"]:
         b.append(("cargo_exp", f["curso"]))
         b.append(("empresa_exp", " | ".join(x for x in (f["instituicao"], f["periodo"], f.get("situacao", "")) if x)))
 
-    b.append(("secao", "CERTIFICACOES"))
+    b.append(("secao", "CERTIFICAÇÕES"))
     for c in d["certificacoes"]:
         linha = "%s | %s | %s" % (c["nome"], c["instituicao"], c["periodo"])
         if c.get("detalhe"):
             linha += " | " + c["detalhe"]
         b.append(("bullet", linha))
-
-    b.append(("secao", "COMPETENCIAS"))
-    for chave in v["competencias"]:
-        g = d["competencias"][chave]
-        b.append(("competencia", (g["titulo"], ", ".join(g["itens"]))))
 
     b.append(("secao", "IDIOMAS"))
     for i in d["idiomas"]:
@@ -76,6 +82,33 @@ def montar_blocos(d, chave_variante):
 # --------------------------------------------------------------------------
 # DOCX — e o formato que mais ATS le sem erro. Use este para upload na Gupy.
 # --------------------------------------------------------------------------
+def _link(paragrafo, url, texto):
+    """Hiperlink clicável no DOCX (python-docx não tem API pública para isso)."""
+    from docx.oxml import OxmlElement
+    from docx.oxml.ns import qn
+    rid = paragrafo.part.relate_to(url, "http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink", is_external=True)
+    h = OxmlElement("w:hyperlink")
+    h.set(qn("r:id"), rid)
+    run = OxmlElement("w:r")
+    rpr = OxmlElement("w:rPr")
+    fonte = OxmlElement("w:rFonts")
+    fonte.set(qn("w:ascii"), FONTE)
+    fonte.set(qn("w:hAnsi"), FONTE)
+    rpr.append(fonte)
+    tam = OxmlElement("w:sz")
+    tam.set(qn("w:val"), "21")
+    rpr.append(tam)
+    u = OxmlElement("w:u")
+    u.set(qn("w:val"), "single")
+    rpr.append(u)
+    run.append(rpr)
+    t = OxmlElement("w:t")
+    t.text = texto
+    run.append(t)
+    h.append(run)
+    paragrafo._p.append(h)
+
+
 def gerar_docx(d, chave_variante, caminho):
     doc = Document()
 
@@ -126,6 +159,17 @@ def gerar_docx(d, chave_variante, caminho):
             par(valor, 10, False, 0, 2)
         elif tipo == "bullet":
             par(BULLET + valor, 10.5, False, 0, 2, recuo=0.16)
+        elif tipo == "case":
+            nome, linha, url = valor
+            p = par(BULLET, 10.5, False, 0, 2, recuo=0.16)
+            r = p.add_run(nome + ": ")
+            r.bold = True
+            r.font.name = FONTE
+            r.font.size = Pt(10.5)
+            r = p.add_run(linha + " ")
+            r.font.name = FONTE
+            r.font.size = Pt(10.5)
+            _link(p, url, url.replace("https://", ""))
         elif tipo == "competencia":
             titulo, itens = valor
             p = doc.add_paragraph()
@@ -185,6 +229,10 @@ def gerar_pdf(d, chave_variante, caminho):
             story.append(Paragraph("<b>%s:</b> %s" % (esc(titulo), esc(itens)), E["competencia"]))
         elif tipo == "bullet":
             story.append(Paragraph(BULLET + esc(valor), E["bullet"]))
+        elif tipo == "case":
+            nome, linha, url = valor
+            story.append(Paragraph('%s<b>%s:</b> %s <link href="%s"><u>%s</u></link>' % (
+                BULLET, esc(nome), esc(linha), url, esc(url.replace("https://", ""))), E["bullet"]))
         else:
             story.append(Paragraph(esc(valor), E[tipo]))
 

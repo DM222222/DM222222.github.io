@@ -90,7 +90,7 @@ def gerar(d, chave_variante="design", caminho=None):
     s.append(Paragraph(esc(v.get("resumo_curto") or v["resumo"]), E["resumo"]))
 
     # experiencia — uma linha por cargo, para caber na pagina
-    s += secao("Experiencia")
+    s += secao("Experiência")
     for i, exp in enumerate(d["experiencia"]):
         bloco = [
             Paragraph(esc(exp["cargo_curto"]), E["cargo_exp"]),
@@ -101,8 +101,15 @@ def gerar(d, chave_variante="design", caminho=None):
             bloco.append(Spacer(1, 5))
         s.append(KeepTogether(bloco))
 
+    # cases — uma linha so, com o link do portfolio
+    if d.get("projetos_destaque"):
+        s.append(Spacer(1, 6))
+        s.append(Paragraph(
+            '<b>Cases selecionados</b> &nbsp; <font color="#6B6B6B">%s</font> &nbsp; <link href="%s" color="#2B2B2B"><u>%s</u></link>'
+            % (esc(" · ".join(c["nome"] for c in d["projetos_destaque"])), p["portfolio"], p["portfolio_curto"]), E["linha"]))
+
     # competencias — os 8 primeiros termos de cada grupo
-    s += secao("Competencias")
+    s += secao("Competências")
     for chave in v["competencias"]:
         g = d["competencias"][chave]
         s.append(Paragraph(
@@ -110,7 +117,7 @@ def gerar(d, chave_variante="design", caminho=None):
             % (esc(g["titulo"]), esc(" · ".join(g["itens"][:8]))), E["comp"]))
 
     # formacao, certificacoes, idiomas
-    s += secao("Formacao e idiomas")
+    s += secao("Formação e idiomas")
     for f in d["formacao"]:
         s.append(Paragraph(
             '<b>%s</b> &nbsp; <font color="#6B6B6B">%s · %s</font>'

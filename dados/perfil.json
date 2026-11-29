@@ -13,22 +13,20 @@
     "linkedin_curto": "linkedin.com/in/danilomorelli",
     "portfolio": "https://dm222222.github.io",
     "portfolio_curto": "dm222222.github.io",
-    "anos_experiencia": 7
+    "anos_experiencia": 5
   },
   "variantes": {
     "design": {
       "rotulo": "Product Designer (CV único)",
       "cargo": "Product Designer | UX/UI Designer",
-      "resumo": "Product Designer com 7 anos de experiência em produtos digitais B2B, B2C, DTC e B2B2C, atuando de ponta a ponta: discovery, pesquisa com usuários, definição de MVP e KPIs, arquitetura da informação, prototipação, interface e design system. Conduzo entrevistas do C-level à operação, traduzo o problema de negócio em requisitos e entrego interface validada com usuários e time técnico. Experiência em produtos com inteligência artificial (anomalias, previsões e recomendações com explicabilidade na interface), mercado financeiro, logística e indústria. Formação em Publicidade e Propaganda e vivência em branding, identidade visual e web design. Desenhei a Torre de Controle, hoje em produção em uma operação de cinco centros de distribuição.",
-      "resumo_curto": "Product Designer com 7 anos em produtos digitais B2B, B2C, DTC e B2B2C: discovery, pesquisa, MVP e KPIs, interface e design system. Experiência em produtos com IA, mercado financeiro, logística e indústria, além de branding e web design.",
+      "resumo": "Product Designer com mais de 5 anos em produtos digitais B2B, com foco em IA e dados para operação crítica. Desenhei a Torre de Controle, monitoramento operacional com IA hoje em produção em uma operação de cinco centros de distribuição e cerca de 350 empresas atendidas. Atuo de ponta a ponta: pesquisa do C-level ao operador, definição de KPIs e MVP, arquitetura da informação, prototipação, interface e design system, com acessibilidade (WCAG).",
+      "resumo_curto": "Product Designer com mais de 5 anos em produtos digitais B2B, com foco em IA e dados para operação crítica. Desenhei a Torre de Controle, monitoramento operacional com IA hoje em produção em uma operação de cinco centros de distribuição e cerca de 350 empresas atendidas.",
       "competencias": [
-        "ux",
-        "produto",
-        "pesquisa",
-        "ia",
-        "dados",
-        "marca",
-        "ferramentas"
+        "pd_design",
+        "pd_pesquisa",
+        "pd_ia",
+        "pd_marca",
+        "pd_ferramentas"
       ]
     }
   },
@@ -132,6 +130,75 @@
         "CSS",
         "Git"
       ]
+    },
+    "pd_design": {
+      "titulo": "Product Design",
+      "itens": [
+        "UX Design",
+        "UI Design",
+        "Design de Produto",
+        "Design System",
+        "Arquitetura da Informação",
+        "Wireframe",
+        "Prototipação",
+        "Teste de Usabilidade",
+        "Acessibilidade (WCAG)",
+        "Design Responsivo",
+        "Data Visualization"
+      ]
+    },
+    "pd_pesquisa": {
+      "titulo": "Pesquisa e Produto",
+      "itens": [
+        "Pesquisa com Usuários",
+        "Entrevista em Profundidade",
+        "Auditoria de Interface",
+        "Personas",
+        "Jornada do Usuário",
+        "Discovery",
+        "Definição de MVP",
+        "Definição de KPIs",
+        "Matriz de Esforço x Impacto",
+        "Modelo SCOR",
+        "Gestão de Stakeholders",
+        "Metodologia Ágil",
+        "Design Thinking"
+      ]
+    },
+    "pd_ia": {
+      "titulo": "IA e Dados",
+      "itens": [
+        "Design de Interface para IA",
+        "Explicabilidade de IA",
+        "IA Generativa (LLM)",
+        "Agentes de IA",
+        "Dashboard",
+        "Monitoramento em Tempo Real",
+        "Integração WMS / ERP / CRM"
+      ]
+    },
+    "pd_marca": {
+      "titulo": "Marca",
+      "itens": [
+        "Identidade Visual",
+        "Branding",
+        "Web Design",
+        "Design de Apresentações"
+      ]
+    },
+    "pd_ferramentas": {
+      "titulo": "Ferramentas",
+      "itens": [
+        "Figma",
+        "Figma Make",
+        "Miro",
+        "Notion",
+        "Claude",
+        "Cursor",
+        "HTML",
+        "CSS",
+        "Git"
+      ]
     }
   },
   "site_habilidades": [
@@ -162,19 +229,19 @@
   ],
   "experiencia": [
     {
-      "cargo": "Consultor Independente em Design de Produto e Marca",
-      "cargo_curto": "Consultor independente",
+      "cargo": "Product Designer Independente",
+      "cargo_curto": "Product Designer independente",
       "empresa": "Autônomo",
       "empresa_site": "",
       "inicio": "01/2025",
       "fim": "Atual",
       "periodo_site": "2025 — Presente",
-      "subtitulo_site": "UX/UI, Branding e Web Design",
+      "subtitulo_site": "Produto digital, interface e marca",
       "local": "São Paulo, SP",
-      "resumo_site": "Marca, site e materiais gráficos para empresas de diversos portes, entregues como um pacote só, da definição do problema à entrega.",
+      "resumo_site": "Pesquisa e definição de produtos digitais, do diagnóstico ao MVP, com interface, design system e site. Identidade visual e marca entram quando o projeto pede.",
       "bullets": [
-        "Conduzo projetos de UX/UI, identidade visual e web design para empresas de diferentes portes, da definição do problema à entrega.",
-        "Entrego identidade visual, aplicação de manual de marca, site e materiais gráficos como pacote integrado."
+        "Conduzo pesquisa e definição de produtos digitais para empresas de serviços, do diagnóstico ao MVP, incluindo um produto de privacidade de dados (DPO as a Service) para um escritório de direito digital.",
+        "Desenho interface, design system e site, e complemento com identidade visual e manual de marca quando o projeto pede."
       ]
     },
     {
@@ -187,13 +254,13 @@
       "periodo_site": "2024 — 2025",
       "subtitulo_site": "Chronus Performance AI",
       "local": "São Paulo, SP",
-      "resumo_site": "Desenhei a Torre de Controle: monitoramento operacional com IA que sinaliza o risco e recomenda a ação, do C-level à gerência. Em produção em uma operação de cinco centros de distribuição.",
+      "resumo_site": "Desenhei a Torre de Controle: monitoramento operacional com IA que sinaliza o risco e recomenda a ação, do C-level à gerência. Em produção em cinco centros de distribuição, para cerca de 350 empresas.",
       "bullets": [
-        "Projetei a Torre de Controle, produto de monitoramento operacional com inteligência artificial embarcada para detecção de anomalias, previsões e recomendações, hoje em produção no cliente.",
-        "Mapeei 23 indicadores de desempenho end-to-end e os distribuí em três níveis de decisão — estratégico, tático e operacional — usando o modelo SCOR, validado com especialista em excelência operacional e com o diretor de logística.",
-        "Conduzi entrevistas em profundidade in loco com CEO e diretores de Operação, Tecnologia e Comercial para levantar as dores de decisão de cada nível.",
-        "Desenhei a arquitetura da informação, os protótipos e a interface final, integrando dados de WMS, ERP e CRM em visualização de tempo real.",
-        "O produto atende uma operação logística de cinco centros de distribuição, mais de 40 mil m² de armazenagem e cerca de 350 empresas parceiras."
+        "Projetei a Torre de Controle, monitoramento operacional com IA que sinaliza o risco e recomenda a ação, para substituir decisões tomadas no feeling.",
+        "Entrevistei in loco o CEO e os diretores de Operação, Tecnologia e Comercial para mapear as dores de decisão de cada nível.",
+        "Organizei 23 KPIs em três níveis de decisão (estratégico, tático e operacional) com o modelo SCOR, validado com o diretor de logística.",
+        "Desenhei arquitetura da informação, protótipos e interface, com um fluxo em que o alerta abre a recomendação, mostra o efeito previsto e pede aprovação, com opção de desfazer.",
+        "O MVP virou produto: integra dados de WMS, ERP e CRM e está em produção em cinco centros de distribuição, com mais de 40 mil m² e cerca de 350 empresas atendidas."
       ]
     },
     {
@@ -206,14 +273,13 @@
       "periodo_site": "2021 — 2023",
       "subtitulo_site": "Startup de IA (confidencial)",
       "local": "São Paulo, SP",
-      "resumo_site": "Auditei e redesenhei o painel de monitoramento em tempo real de uma plataforma de IA para mineração. Entreguei o sistema de interface: três temas, estados e versões desktop, tablet e mobile.",
+      "resumo_site": "Auditei a interface legada e redesenhei o painel de monitoramento em tempo real de uma plataforma de IA para mineração: design system, três temas para três ambientes de luz e desligamento da IA com confirmação.",
       "bullets": [
-        "Projetei o dashboard de monitoramento em tempo real de uma plataforma de inteligência artificial aplicada a maquinário industrial, na indústria de mineração.",
-        "Realizei a auditoria de usabilidade e acessibilidade da interface legada e transformei cada achado em especificação de redesenho.",
-        "Entreguei o sistema de interface completo: design system com tokens, três temas (light, sunlight de campo e dark para videowall), estados de erro, carregamento e vazio, e versões desktop, tablet e mobile.",
-        "Desenhei o fluxo de autenticação SSO e recuperação de senha.",
-        "Validei protótipos com usuários e com o time de engenharia; respondi também pelo design de apresentações e pela aplicação do manual de marca.",
-        "Participei da construção da estratégia de entrada no mercado da empresa."
+        "Projetei o painel de monitoramento em tempo real de uma plataforma de IA que controla maquinário industrial em plantas de mineração.",
+        "Auditei a interface legada por quatro lentes (legibilidade, hierarquia, estados e segurança da ação) e transformei os 13 achados em especificação de redesenho.",
+        "Criei o design system com tokens, três temas para três ambientes de luz (escritório, campo sob sol e videowall) e estados de erro, carregamento e vazio, em desktop, tablet e mobile, conferido contra a WCAG 2.1 AA.",
+        "Redesenhei o desligamento da IA, que controla 18 parâmetros: impacto antes do clique, motivo obrigatório e confirmação.",
+        "Validei protótipos com operadores e engenharia e apoiei a estratégia de entrada no mercado, as apresentações comerciais e o manual de marca."
       ]
     },
     {
@@ -226,13 +292,13 @@
       "periodo_site": "2020 — 2021",
       "subtitulo_site": "Open Flow Labs",
       "local": "São Paulo, SP",
-      "resumo_site": "Pesquisa e definição do MVP de um produto de aquisição de ativos para o mercado financeiro. Hoje é um ecossistema na carteira de um fundo.",
+      "resumo_site": "Pesquisei e defini o MVP de um ecossistema de aquisição de precatórios para o mercado financeiro, que hoje está na carteira do fundo que o adquiriu.",
       "bullets": [
-        "Conduzi a pesquisa de um produto digital de aquisição de ativos para o mercado financeiro, com abordagem centrada no usuário.",
-        "Mapeei a jornada do usuário e os fluxos em parceria com o Product Owner e validei as hipóteses de produto.",
-        "Construí e validei as personas, centradas na figura do originador, agente central na geração de negócio.",
-        "Priorizei o escopo com matriz de esforço x impacto para definir um MVP enxuto.",
-        "O MVP evoluiu para um ecossistema tecnológico, hoje ofertado na carteira de produtos do fundo de investimento que o adquiriu."
+        "Conduzi a pesquisa de um ecossistema digital de aquisição de precatórios para o mercado financeiro, com abordagem centrada no usuário e Lean.",
+        "Mapeei a jornada e os fluxos com o Product Owner, do cadastro da oportunidade à due diligence, onboarding e liquidação.",
+        "Agrupei cinco perfis de originador em três personas, o que reduziu o escopo do primeiro lançamento.",
+        "Priorizei as tarefas com matriz de esforço x impacto, validada com as partes interessadas, e o MVP nasceu em torno do cadastro de oportunidade.",
+        "O MVP evoluiu para um ecossistema hoje ofertado na carteira do fundo de investimento que o adquiriu."
       ]
     }
   ],
@@ -240,7 +306,7 @@
     {
       "curso": "Bacharelado em Publicidade e Propaganda",
       "instituicao": "Universidade Anhembi Morumbi",
-      "periodo": "2014 — 2018",
+      "periodo": "2014 - 2018",
       "periodo_site": "Anhembi Morumbi · 2018",
       "situacao": ""
     }
@@ -273,17 +339,20 @@
     {
       "nome": "Torre de Controle",
       "contexto": "Chronus Performance AI",
-      "linha": "Monitoramento operacional com IA para logística. 23 indicadores em três níveis de decisão (modelo SCOR). Em produção."
+      "linha": "monitoramento com IA que recomenda a ação, em produção em 5 CDs.",
+      "url": "https://dm222222.github.io/cases/torre-de-controle.html"
     },
     {
-      "nome": "Painel de monitoramento de planta de mineração",
+      "nome": "Painel de operação em mineração",
       "contexto": "Startup de IA (confidencial)",
-      "linha": "Auditoria da interface legada e redesenho completo: design system com tokens, três temas e quatro telas de operação."
+      "linha": "auditoria da interface legada e redesenho para três ambientes de luz.",
+      "url": "https://dm222222.github.io/cases/painel-de-mineracao.html"
     },
     {
-      "nome": "Aquisição de ativos",
+      "nome": "Open Flow Labs",
       "contexto": "Open Flow Labs",
-      "linha": "Pesquisa e definição de MVP para o mercado financeiro. Evoluiu para ecossistema adquirido por um fundo."
+      "linha": "da pesquisa ao MVP de um ecossistema adquirido por um fundo.",
+      "url": "https://dm222222.github.io/cases/open-flow-labs.html"
     }
   ]
 }

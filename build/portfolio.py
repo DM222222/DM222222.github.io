@@ -32,11 +32,24 @@ def _abertura(t):
     a = t["abertura"]
     papel = a.get("papel")
     lead = ("<strong>%s</strong> " % e(papel) if papel else "") + e(a["paragrafo"])
-    return (
+    h = (
         '      <p class="eyebrow">%s</p>\n'
         '      <h1 id="titulo">%s</h1>\n'
         '      <p class="lead">%s</p>\n' % (e(a["cargo"]), e(a.get("nome", a["titulo"])), lead)
     )
+    if a.get("status"):
+        h += ('      <p class="hero-status"><span class="dot" aria-hidden="true"></span><strong>%s</strong>%s</p>\n'
+              % (e(a["status"]), (" · " + e(a["modelo"])) if a.get("modelo") else ""))
+    if a.get("ctas"):
+        bts = ""
+        for c in a["ctas"]:
+            extra = ' target="_blank" rel="noopener"' if c.get("nova_aba") else ""
+            sr = '<span class="sr-only"> (abre em nova aba)</span>' if c.get("nova_aba") else ""
+            bts += '<a class="btn btn-%s" href="%s"%s>%s%s</a>' % (c.get("tipo", "ghost"), c["href"], extra, e(c["rotulo"]), sr)
+        h += '      <div class="hero-cta">%s</div>\n' % bts
+    if a.get("fatos"):
+        h += '      <ul class="hero-facts">%s</ul>\n' % "".join("<li>%s</li>" % e(f) for f in a["fatos"])
+    return h
 
 
 def _apoio(t):
@@ -48,6 +61,24 @@ def _apoio(t):
     return (
         '      <div class="sec-head"><h2 id="h-apoio">%s</h2></div>\n'
         '      <ol class="apoio">\n%s      </ol>\n' % (e(a["titulo"]), itens)
+    )
+
+
+def _ia(t):
+    a = t["ia_processo"]
+    itens = "".join('          <li><b>%s</b><span>%s</span></li>\n' % (e(x["titulo"]), e(x["texto"])) for x in a["itens"])
+    ferr = "".join("<li>%s</li>" % e(f) for f in a["ferramentas"])
+    nota = ('        <p class="ia-nota">%s</p>\n' % e(a["nota"])) if a.get("nota") else ""
+    return (
+        '      <div class="ia-grid">\n'
+        '        <div>\n'
+        '        <h2 id="h-ia">%s</h2>\n'
+        '        <p class="ia-intro">%s</p>\n'
+        '        <ul class="ia-tools" aria-label="Ferramentas do dia a dia">%s</ul>\n'
+        '%s'
+        '        </div>\n'
+        '        <ul class="ia-list">\n%s        </ul>\n'
+        '      </div>\n' % (e(a["titulo"]), e(a["intro"]), ferr, nota, itens)
     )
 
 
@@ -118,6 +149,8 @@ def sincronizar(d):
     antes = doc
     doc = _trocar(doc, "abertura", _abertura(t), "      ")
     doc = _trocar(doc, "apoio", _apoio(t), "      ")
+    if t.get("ia_processo"):
+        doc = _trocar(doc, "ia", _ia(t), "      ")
     doc = _trocar(doc, "cases", _cases(t), "      ")
     doc = re.sub(
         r"(<!--\s*SYNC:contato_titulo\s*-->).*?(<!--\s*/SYNC:contato_titulo\s*-->)",

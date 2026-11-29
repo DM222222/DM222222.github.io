@@ -1,12 +1,33 @@
 {
   "_leia_me": "Textos aprovados do novo portfolio (P&B), secao por secao. Fonte de verdade para a implementacao.",
   "abertura": {
-    "cargo": "Baseado em São Paulo, SP",
-    "papel": "Product Designer com foco em UX e UI.",
+    "cargo": "Localizado em São Paulo, SP",
+    "papel": "Product Designer com mais de 5 anos de experiência.",
     "titulo": "Product Designer",
-    "paragrafo": "Ajudo times a transformar operações complexas e dados em decisões claras, em produtos com IA e operação crítica.",
+    "paragrafo": "Uso IA para ajudar times a transformar operações complexas e dados em decisões claras.",
     "linha_pessoal": null,
-    "nome": "Danilo Morelli"
+    "nome": "Danilo Morelli",
+    "status": "Disponível para novos projetos",
+    "modelo": "CLT ou PJ · remoto, híbrido ou presencial",
+    "ctas": [
+      {
+        "rotulo": "Ver cases",
+        "href": "#cases",
+        "tipo": "solid"
+      },
+      {
+        "rotulo": "Baixar CV",
+        "href": "assets/cv/CV_Danilo_Morelli.pdf",
+        "tipo": "ghost",
+        "nova_aba": true
+      }
+    ],
+    "fatos": [
+      "Mais de 5 anos em produto digital",
+      "Publicidade e Propaganda, Anhembi Morumbi",
+      "Certificação em UX Design, Digital House",
+      "Figma, Figma Make, Claude, Cursor"
+    ]
   },
   "cases": [
     {
@@ -121,22 +142,51 @@
     "titulo": "Como eu apoio",
     "itens": [
       {
-        "titulo": "Pesquisa até a decisão",
-        "texto": "Entrevisto do C-Level ao operador de turno para descobrir qual decisão o produto precisa sustentar."
+        "titulo": "Pessoas, processos e tecnologia",
+        "texto": "Olho a operação pelos três lados antes de desenhar a tela: quem decide e quem executa, como o trabalho flui hoje e quais sistemas sustentam o dado. A solução nasce onde os três se encontram."
       },
       {
-        "titulo": "Escopo que cabe no MVP",
-        "texto": "Organizo os KPIs por nível de decisão e priorizo por esforço e impacto, para o MVP nascer enxuto e virar produto."
+        "titulo": "Do discovery à entrega",
+        "texto": "Acompanho o produto da primeira entrevista ao protótipo validado e à especificação para o time técnico, até rodar com gente de verdade."
       },
       {
-        "titulo": "Leitura no primeiro segundo",
-        "texto": "Desenho hierarquia, estados de erro e sem sinal, e status que não dependem só de cor, conferidos contra a WCAG."
+        "titulo": "Pesquisa com quem vive o problema",
+        "texto": "Converso com cada parte interessada, do C-level à operação, até as dores e os objetivos ficarem claros."
       },
       {
-        "titulo": "IA com controle humano",
-        "texto": "Toda recomendação mostra o efeito antes da ação, pede aprovação e tem caminho de volta. Assim a equipe confia no automático."
+        "titulo": "Dados que viram ação",
+        "texto": "Desenho produtos com IA embarcada em que o dado não fica parado no gráfico: vira alerta, recomendação e próxima ação, com o usuário sempre no controle."
       }
     ]
   },
-  "contato_titulo": "Para falar de produto, dados e design."
+  "contato_titulo": "Para falar de produto, dados e design.",
+  "ia_processo": {
+    "titulo": "IA no meu processo",
+    "intro": "Uso IA todos os dias para ganhar velocidade sem terceirizar o julgamento. A pesquisa, as escolhas de design e a decisão final continuam comigo.",
+    "itens": [
+      {
+        "titulo": "Pesquisa e síntese",
+        "texto": "Uso o Claude para organizar entrevistas, cruzar achados e testar hipóteses antes de levá-las ao time."
+      },
+      {
+        "titulo": "Do protótipo ao código",
+        "texto": "Prototipo no Figma e levo para HTML versionado no GitHub. Os protótipos navegáveis deste portfólio nasceram assim."
+      },
+      {
+        "titulo": "Produtos com IA embarcada",
+        "texto": "Desenho interfaces em que a IA sinaliza o risco, recomenda a ação e explica o porquê, com aprovação humana e caminho de volta."
+      },
+      {
+        "titulo": "Sistemas agênticos",
+        "texto": "Em um projeto próprio, criei um sistema de agentes baseado em ontologia operacional: o vocabulário, as regras e as relações da operação orientam cada agente."
+      }
+    ],
+    "ferramentas": [
+      "Claude",
+      "Figma",
+      "GitHub",
+      "Hugging Face"
+    ],
+    "nota": "Curso de grandes modelos de linguagem (LLM), 2025"
+  }
 }
