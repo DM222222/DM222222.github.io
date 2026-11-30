@@ -40,22 +40,35 @@
     </div>
 
 
-    <div class="block split">
-    <section class="split-col" aria-labelledby="tese">
+    <section class="block" aria-labelledby="problema">
       <div class="cols">
-        <h2 id="tese">A tese</h2>
+        <h2 id="problema">O problema</h2>
         <div class="prose">
-          <p>O operador de turno não decide com dado. Decide com o que consegue ler no primeiro segundo.</p>
-          <p>A tela original tinha os números certos. Faltava dizer qual deles importa agora, e faltava sobreviver à luz do dia. Corrigi o que era erro de leitura e mantive a identidade do cliente: o mesmo roxo, o mesmo azul, o mesmo vermelho.</p>
+          <p class="lede">O operador de turno não decide com dado. Decide com o que consegue ler no primeiro segundo.</p>
+          <p>A operação roda em regime extremo e crítico: a IA intervém em maquinário industrial, e a interface precisa sinalizar exceções e alertas sem margem para dúvida. A tela original tinha os números certos. Faltava dizer qual deles importa agora, e faltava funcionar fora da sala escura.</p>
         </div>
       </div>
     </section>
-    <section class="split-col" aria-labelledby="contexto">
+    <section class="block" aria-labelledby="papel">
+      <div class="cols">
+        <h2 id="papel">Meu papel e o time</h2>
+        <div class="prose">
+          <p class="lede">Fui o designer do painel nas duas versões do produto.</p>
+          <dl class="ficha">
+            <div><dt>O que fiz</dt><dd>Inspect e auditoria da interface legada, redesenho do painel, sistema de interface e protótipo.</dd></div>
+            <div><dt>Com quem</dt><dd>Com o CPO e o time de cientistas de dados.</dd></div>
+            <div><dt>Duração</dt><dd>Todo o meu período na empresa, de 2021 a 2023, em duas fases: primeiro o inspect e o redesenho do painel, depois uma nova interface na segunda versão.</dd></div>
+            <div><dt>Como validei</dt><dd>Testes de usabilidade remotos com os operadores.</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+    <section class="block" aria-labelledby="contexto">
       <div class="cols">
         <h2 id="contexto">O contexto</h2>
         <div class="prose">
-          <p>A empresa desenvolvia inteligência artificial atuando sobre maquinário industrial. O painel de monitoramento era o ponto de contato mais importante entre o cliente e essa tecnologia: onde, ao vivo, se via o que a planta e a IA estavam fazendo.</p>
-          <p>A mesma tela vive em três lugares, com luz diferente:</p>
+          <p class="lede">A mesma tela vive em três lugares, com luz diferente.</p>
+          <p>A empresa desenvolvia IA para maquinário industrial, e o painel era o principal ponto de contato do cliente com essa tecnologia. Ele nasceu para a sala de operação escura. Introduzi o tema claro para que funcionasse também fora dela:</p>
           <ul>
             <li><b>Sala de controle</b>Luz baixa, turnos de 12 horas, tela sempre aberta. É onde o tema escuro faz sentido.</li>
             <li><b>Tablet em campo</b>Sol direto e uma mão livre. Fundo escuro vira espelho.</li>
@@ -64,7 +77,6 @@
         </div>
       </div>
     </section>
-    </div>
 
     <figure class="block">
       <img src="../assets/projects/dashboard-discovery.jpg" alt="Board de inspect da interface legada, com os pontos de melhoria numerados sobre a tela original." width="1207" height="1080" loading="lazy">
@@ -73,9 +85,10 @@
 
     <section class="block" aria-labelledby="auditoria">
       <div class="cols">
-        <h2 id="auditoria">A auditoria</h2>
+        <h2 id="auditoria">Como cheguei lá</h2>
         <div class="prose">
-          <p>Usuário-alvo: o <strong>operador de sala de controle</strong>. Auditei a interface legada por quatro lentes e encontrei treze problemas. Quatro custam turno:</p>
+          <p class="lede">Auditei a interface legada por quatro lentes e encontrei treze problemas.</p>
+          <p>Usuário-alvo: o <strong>operador de sala de controle</strong>. Quatro problemas custavam turno:</p>
           <ul>
             <li><b>Legibilidade</b>O botão principal da tela de entrada tinha contraste de 1,2:1. A ação mais importante era invisível.</li>
             <li><b>Hierarquia</b>Quatro cartões do mesmo tamanho e gráficos sem números nos eixos. Nada dizia o que importava agora.</li>
@@ -85,51 +98,57 @@
         </div>
       </div>
     </section>
-
-    <section class="block" aria-labelledby="redesenho">
+    <section class="block" aria-labelledby="decisoes">
       <div class="cols">
-        <h2 id="redesenho">O redesenho</h2>
+        <h2 id="decisoes">Decisões de design</h2>
         <div class="prose">
-          <ul>
-            <li><b>Um número manda, os outros apoiam</b>Cada indicador ganhou unidade, legenda e comparação com a meta.</li>
-            <li><b>Estados desenhados</b>Sem sinal, carregando e erro dizem o que aconteceu, desde quando e o que fazer.</li>
-            <li><b>Status nunca só por cor</b>Ícone e rótulo em cada estado, como "▲ AT LIMIT" e "✓ IN RANGE", legíveis até em escala de cinza.</li>
-            <li><b>Quatro telas para quatro perguntas</b>Circuits (onde está o problema), Parameters (o que eu mudo), History (o que aconteceu) e Reports (o que eu entrego).</li>
+          <ul class="dec">
+            <li><b>Um número manda, os outros apoiam</b>Cada indicador ganhou unidade, legenda e comparação com a meta.<span class="why"><em>Por quê:</em> com quatro cartões do mesmo tamanho, nada dizia o que importava agora.</span></li>
+            <li><b>Estados desenhados</b>Sem sinal, carregando e erro dizem o que aconteceu, desde quando e o que fazer.<span class="why"><em>Por quê:</em> diante de uma célula vazia, o operador não sabia se esperava ou se agia.</span></li>
+            <li><b>Status nunca só por cor</b>Ícone e rótulo em cada estado, como "▲ AT LIMIT" e "✓ IN RANGE".<span class="why"><em>Por quê:</em> a sala é escura, o tablet pega sol e o videowall é lido a 4 metros. Cor sozinha não aguenta.</span></li>
+            <li><b>Quatro telas para quatro perguntas</b>Circuits (onde está o problema), Parameters (o que eu mudo), History (o que aconteceu) e Reports (o que eu entrego).<span class="why"><em>Por quê:</em> o painel antigo tentava responder tudo numa tela só.</span></li>
           </ul>
         </div>
       </div>
     </section>
-
     <section class="block" aria-labelledby="ia">
       <div class="cols">
         <h2 id="ia">Desligar a IA, com atrito</h2>
         <div class="prose">
-          <p>Uma ação que devolve dezoito parâmetros ao operador merece atrito. O fluxo mostra o impacto antes do clique, pede o motivo, exige segurar para confirmar e devolve o controle à vista, um parâmetro por vez. Sem IA, a previsão não exibe número velho: mostra que não existe.</p>
+          <p class="lede">Uma ação que devolve dezoito parâmetros ao operador merece atrito.</p>
+          <p>O fluxo mostra o impacto antes do clique, pede o motivo, exige segurar para confirmar e devolve o controle à vista, um parâmetro por vez. Sem IA, a previsão não exibe número velho: mostra que não existe.</p>
           <p>A confiança na IA se constrói com o botão de desligar. O operador confia no automático quando sabe como sair dele.</p>
         </div>
       </div>
     </section>
-
     <section class="block" aria-labelledby="sistema">
       <div class="cols">
         <h2 id="sistema">O sistema por baixo</h2>
         <div class="prose">
-          <p>As telas compartilham um único sistema de variáveis de cor, nos três ambientes de luz: <strong>Claro</strong> para o escritório, <strong>Sol</strong> para o tablet em campo e <strong>Escuro</strong> para o videowall. O Sol não é o claro com mais brilho: tem bordas mais grossas e um roxo mais fechado, para não sumir na luz.</p>
-          <p>O contraste de texto e de componentes foi conferido contra a WCAG 2.1 AA, e os poucos pares abaixo do mínimo foram corrigidos no protótipo.</p>
+          <p class="lede">Um único sistema de cor para três ambientes de luz.</p>
+          <p><strong>Claro</strong> para o escritório, <strong>Sol</strong> para o tablet em campo e <strong>Escuro</strong> para a sala de controle e o videowall. O Sol não é o claro com mais brilho: tem bordas mais grossas e um roxo mais fechado, para não sumir na luz. O contraste foi conferido contra a WCAG 2.1 AA.</p>
         </div>
       </div>
     </section>
-
     <section class="block" aria-labelledby="resultado">
       <div class="cols">
         <h2 id="resultado">O resultado</h2>
         <div class="prose">
-          <p>Mantive a marca e troquei a leitura: treze achados corrigidos, três temas para os três ambientes de luz, seis estados desenhados e quatro telas novas para o que vem depois do painel.</p>
-          <p>A medição ainda não aconteceu: a régua está escrita e espera o campo.</p>
+          <p class="lede">Os operadores aprovaram a clareza e a objetividade do sistema.</p>
+          <p>Um nível acima, a gestão passou a comparar desempenho e qualidade entre operadores.</p>
+          <p>Mantive a marca e troquei a leitura: treze achados corrigidos, três temas para três ambientes de luz, seis estados desenhados e quatro telas novas.</p>
         </div>
       </div>
     </section>
-
+    <section class="block" aria-labelledby="aprendi">
+      <div class="cols">
+        <h2 id="aprendi">O que aprendi</h2>
+        <div class="prose">
+          <p class="lede">Por trás de uma interface crítica existe um ecossistema inteiro.</p>
+          <p>Este projeto me mostrou o tamanho do ecossistema operacional que existe por trás de uma tela num contexto como esse: maquinário, IA, turnos e gestão, todos dependendo do que ela mostra.</p>
+        </div>
+      </div>
+    </section>
     <section class="block" aria-labelledby="prototipo">
       <div class="cols">
         <h2 id="prototipo">Experimente</h2>
