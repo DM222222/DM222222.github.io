@@ -66,7 +66,7 @@ def _apoio(t):
 
 def _ia(t):
     a = t["ia_processo"]
-    itens = "".join('          <li><b>%s</b><span>%s</span></li>\n' % (e(x["titulo"]), e(x["texto"])) for x in a["itens"])
+    itens = "".join('          <li><b>%s</b>%s</li>\n' % (e(x["titulo"]), "<span>%s</span>" % e(x["texto"]) if x.get("texto") else "") for x in a["itens"])
     ferr = "".join("<li>%s</li>" % e(f) for f in a["ferramentas"])
     nota = ('        <p class="ia-nota">%s</p>\n' % e(a["nota"])) if a.get("nota") else ""
     return (

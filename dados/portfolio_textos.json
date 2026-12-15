@@ -1,7 +1,7 @@
 {
   "_leia_me": "Textos aprovados do novo portfolio (P&B), secao por secao. Fonte de verdade para a implementacao.",
   "abertura": {
-    "cargo": "Localizado em São Paulo, SP",
+    "cargo": "São Paulo, SP",
     "papel": "Product Designer com mais de 5 anos de experiência.",
     "titulo": "Product Designer",
     "paragrafo": "Uso IA para ajudar times a transformar operações complexas e dados em decisões claras.",
@@ -25,8 +25,7 @@
     "fatos": [
       "Mais de 5 anos em produto digital",
       "Publicidade e Propaganda, Anhembi Morumbi",
-      "Certificação em UX Design, Digital House",
-      "Figma, Figma Make, Claude, Cursor"
+      "Certificação em UX Design, Digital House"
     ]
   },
   "cases": [
@@ -147,7 +146,7 @@
       },
       {
         "titulo": "Do discovery à entrega",
-        "texto": "Acompanho o produto da primeira entrevista ao protótipo validado e à especificação para o time técnico, até rodar com gente de verdade."
+        "texto": "Acompanho o produto da pesquisa à especificação para o time técnico, garantindo que a solução atenda aos objetivos de negócio e beneficie gente de verdade."
       },
       {
         "titulo": "Pesquisa com quem vive o problema",
@@ -155,7 +154,7 @@
       },
       {
         "titulo": "Dados que viram ação",
-        "texto": "Desenho produtos com IA embarcada em que o dado não fica parado no gráfico: vira alerta, recomendação e próxima ação, com o usuário sempre no controle."
+        "texto": "Desenho produtos e serviços orientados pelos dados e minha missão é garantir que os mesmos não fiquem parados no gráfico: virem alerta, recomendação e próxima ação, com o usuário sempre no controle."
       }
     ]
   },
@@ -166,15 +165,15 @@
     "itens": [
       {
         "titulo": "Pesquisa e síntese",
-        "texto": "Uso o Claude para organizar entrevistas, cruzar achados e testar hipóteses antes de levá-las ao time."
+        "texto": ""
       },
       {
         "titulo": "Do protótipo ao código",
-        "texto": "Prototipo no Figma e levo para HTML versionado no GitHub. Os protótipos navegáveis deste portfólio nasceram assim."
+        "texto": ""
       },
       {
         "titulo": "Produtos com IA embarcada",
-        "texto": "Desenho interfaces em que a IA sinaliza o risco, recomenda a ação e explica o porquê, com aprovação humana e caminho de volta."
+        "texto": ""
       },
       {
         "titulo": "Sistemas agênticos",
