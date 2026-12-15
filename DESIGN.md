@@ -1,3 +1,5 @@
+> **Atualização 2026-12-15:** o visual passou a ser P&B clean (fundo branco, texto preto, sem gradientes, texturas nem sombras), no estilo de apparicio.com. Os tokens de cor abaixo ficaram históricos; vale o que está em `assets/css/site.css`. Exceções: retrato em cor natural e capas dos cases com o lilás atual.
+
 # DESIGN.md — dm222222.github.io
 
 > Todo valor abaixo foi extraído direto do CSS em `index.html` (não inventado). Se um valor não estiver aqui, pergunte antes de inventar um novo — e, se for genuinamente necessário, registre no log de decisões no final deste arquivo.
