@@ -278,11 +278,11 @@
       "local": "São Paulo, SP",
       "resumo_site": "Auditei a interface legada e redesenhei o painel de monitoramento em tempo real de uma plataforma de IA para mineração.",
       "bullets": [
-        "Projetei o painel de monitoramento em tempo real de uma plataforma de IA que controla maquinário industrial em plantas de mineração.",
-        "Auditei a interface legada por quatro lentes (legibilidade, hierarquia, estados e segurança da ação) e transformei os 13 achados em especificação de redesenho.",
-        "Criei o design system com tokens, três temas para três ambientes de luz (escritório, campo sob sol e videowall) e estados de erro, carregamento e vazio, em desktop, tablet e mobile, conferido contra a WCAG 2.1 AA.",
+        "Redesenhei o painel de monitoramento em tempo real de uma plataforma de IA que controla maquinário industrial em plantas de mineração.",
+        "Auditei a interface legada por quatro lentes (legibilidade, hierarquia, estados e segurança da ação) e corrigi os 13 problemas no redesenho.",
+        "Criei o design system com tokens, três temas para três ambientes de luz (escritório, campo sob sol e sala de controle) e estados de erro, carregamento e vazio, em desktop, tablet e mobile, conferido contra a WCAG 2.1 AA.",
         "Redesenhei o desligamento da IA, que controla 18 parâmetros: impacto antes do clique, motivo obrigatório e confirmação.",
-        "Validei protótipos com operadores e engenharia e apoiei a estratégia de entrada no mercado, as apresentações comerciais e o manual de marca."
+        "Validei protótipos em testes de usabilidade remotos com os operadores e apoiei a estratégia de entrada no mercado, as apresentações comerciais e o manual de marca."
       ]
     },
     {
@@ -301,7 +301,7 @@
         "Mapeei a jornada e os fluxos com o Product Owner, do cadastro da oportunidade à due diligence, onboarding e liquidação.",
         "Agrupei cinco perfis de originador em três personas, o que reduziu o escopo do primeiro lançamento.",
         "Priorizei as tarefas com matriz de esforço x impacto, validada com as partes interessadas, e o MVP nasceu em torno do cadastro de oportunidade.",
-        "O MVP evoluiu para um ecossistema hoje ofertado na carteira do fundo de investimento que o adquiriu."
+        "O MVP virou um ecossistema tecnológico, hoje na carteira do fundo de investimento que o adquiriu."
       ]
     }
   ],
