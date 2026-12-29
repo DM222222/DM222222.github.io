@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Ler a planta num relance — Danilo Morelli</title>
+<title>Painel de mineração — Danilo Morelli</title>
 <meta name="description" content="Case: da auditoria da interface legada ao redesenho de um dashboard de monitoramento operacional para mineração.">
 <link rel="icon" href="../assets/logo-dm.svg" type="image/svg+xml">
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
@@ -14,11 +14,12 @@
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 <header class="nav">
   <div class="container">
-    <a class="logo" href="../index.html" aria-label="Danilo Morelli, início"><img src="../assets/logo-dm.svg" alt="" width="34" height="34"></a>
+    <a class="logo" href="../index.html" aria-label="Danilo Morelli, início"><img src="../assets/logo-dm.svg" alt="" width="34" height="34"><span class="txt">Danilo Morelli <span class="who">· Product Designer</span></span></a>
     <nav aria-label="Principal"><ul>
       <li><a class="l" href="../index.html#cases">Cases</a></li>
       <li><a class="l" href="../index.html#trajetoria">Trajetória</a></li>
       <li><a class="l" href="../index.html#contato">Contato</a></li>
+      <li><a class="l" href="../assets/cv/CV_Danilo_Morelli.pdf" target="_blank" rel="noopener">CV (PDF)<span class="sr-only"> abre em nova aba</span></a></li>
     </ul></nav>
   </div>
 </header>
@@ -44,8 +45,8 @@
       <div class="cols">
         <h2 id="problema">O problema</h2>
         <div class="prose">
-          <p class="lede">O operador de turno não decide com dado. Decide com o que consegue ler no primeiro segundo.</p>
-          <p>A operação roda em regime extremo e crítico: a IA intervém em maquinário industrial, e a interface precisa sinalizar exceções e alertas sem margem para dúvida. A tela original tinha os números certos. Faltava dizer qual deles importa agora, e faltava funcionar fora da sala escura.</p>
+          <p class="lede">A tela precisava sinalizar exceções e alertas com clareza.</p>
+          <p>A operação é crítica: a IA intervém em maquinário industrial. A tela original tinha os números certos, mas não dizia qual importava agora e só funcionava na sala escura.</p>
         </div>
       </div>
     </section>
@@ -55,9 +56,9 @@
         <div class="prose">
           <p class="lede">Fui o designer do painel nas duas versões do produto.</p>
           <dl class="ficha">
-            <div><dt>O que fiz</dt><dd>Inspect e auditoria da interface legada, redesenho do painel, sistema de interface e protótipo.</dd></div>
-            <div><dt>Com quem</dt><dd>Com o CPO e o time de cientistas de dados.</dd></div>
-            <div><dt>Duração</dt><dd>Todo o meu período na empresa, de 2021 a 2023, em duas fases: primeiro o inspect e o redesenho do painel, depois uma nova interface na segunda versão.</dd></div>
+            <div><dt>O que fiz</dt><dd>Auditoria da interface legada, redesenho do painel, sistema de interface e protótipo.</dd></div>
+            <div><dt>Com quem</dt><dd>CPO e cientistas de dados.</dd></div>
+            <div><dt>Duração</dt><dd>De 2021 a 2023, em duas fases: primeiro a auditoria e o redesenho do painel, depois uma nova interface na segunda versão.</dd></div>
             <div><dt>Como validei</dt><dd>Testes de usabilidade remotos com os operadores.</dd></div>
           </dl>
         </div>
@@ -68,44 +69,44 @@
         <h2 id="contexto">O contexto</h2>
         <div class="prose">
           <p class="lede">A mesma tela vive em três lugares, com luz diferente.</p>
-          <p>A empresa desenvolvia IA para maquinário industrial, e o painel era o principal ponto de contato do cliente com essa tecnologia. Ele nasceu para a sala de operação escura. Introduzi o tema claro para que funcionasse também fora dela:</p>
+          <p>O painel era o principal ponto de contato do cliente com a IA e nasceu para a sala de operação escura. Introduzi o tema claro para que funcionasse também fora dela:</p>
           <ul>
-            <li><b>Sala de controle</b>Luz baixa, turnos de 12 horas, tela sempre aberta. É onde o tema escuro faz sentido.</li>
-            <li><b>Tablet em campo</b>Sol direto e uma mão livre. Fundo escuro vira espelho.</li>
-            <li><b>Videowall</b>Lido a 4 metros. O número tem que valer de longe.</li>
+            <li><b>Sala de controle</b>Luz baixa e tela sempre aberta.</li>
+            <li><b>Tablet em campo</b>Sol direto na tela.</li>
+            <li><b>Videowall</b>Leitura de longe.</li>
           </ul>
         </div>
       </div>
     </section>
-
-    <figure class="block">
-      <img src="../assets/projects/dashboard-discovery.jpg" alt="Board de inspect da interface legada, com os pontos de melhoria numerados sobre a tela original." width="1207" height="1080" loading="lazy">
-      <figcaption>O inspect da interface legada.</figcaption>
-    </figure>
 
     <section class="block" aria-labelledby="auditoria">
       <div class="cols">
         <h2 id="auditoria">Como cheguei lá</h2>
         <div class="prose">
           <p class="lede">Auditei a interface legada por quatro lentes e encontrei treze problemas.</p>
-          <p>Usuário-alvo: o <strong>operador de sala de controle</strong>. Quatro problemas custavam turno:</p>
+          <p>Os principais, para o <strong>operador de sala de controle</strong>:</p>
           <ul>
-            <li><b>Legibilidade</b>O botão principal da tela de entrada tinha contraste de 1,2:1. A ação mais importante era invisível.</li>
-            <li><b>Hierarquia</b>Quatro cartões do mesmo tamanho e gráficos sem números nos eixos. Nada dizia o que importava agora.</li>
-            <li><b>Estados</b>Sem estados de erro, vazio ou carregamento. Célula vazia por falta de sinal era igual a célula carregando.</li>
-            <li><b>Segurança da ação</b>Desligar a IA, que controla dezoito parâmetros, era um clique sem confirmação e sem registro do motivo.</li>
+            <li><b>Legibilidade</b>O botão principal tinha contraste baixo demais.</li>
+            <li><b>Hierarquia</b>Quatro cartões do mesmo tamanho e gráficos sem números nos eixos.</li>
+            <li><b>Estados</b>Não havia estados de erro, vazio ou carregamento.</li>
+            <li><b>Segurança da ação</b>Desligar a IA, que controla dezoito parâmetros, era um clique sem confirmação.</li>
           </ul>
         </div>
       </div>
     </section>
+    <figure class="block">
+      <img src="../assets/projects/dashboard-discovery.jpg" alt="Board de inspect da interface legada, com os pontos de melhoria numerados sobre a tela original." width="1207" height="1080" loading="lazy">
+      <figcaption>Auditoria da interface legada.</figcaption>
+    </figure>
+
     <section class="block" aria-labelledby="decisoes">
       <div class="cols">
         <h2 id="decisoes">Decisões de design</h2>
         <div class="prose">
           <ul class="dec">
             <li><b>Um número manda, os outros apoiam</b>Cada indicador ganhou unidade, legenda e comparação com a meta.<span class="why"><em>Por quê:</em> com quatro cartões do mesmo tamanho, nada dizia o que importava agora.</span></li>
-            <li><b>Estados desenhados</b>Sem sinal, carregando e erro dizem o que aconteceu, desde quando e o que fazer.<span class="why"><em>Por quê:</em> diante de uma célula vazia, o operador não sabia se esperava ou se agia.</span></li>
-            <li><b>Status nunca só por cor</b>Ícone e rótulo em cada estado, como "▲ AT LIMIT" e "✓ IN RANGE".<span class="why"><em>Por quê:</em> a sala é escura, o tablet pega sol e o videowall é lido a 4 metros. Cor sozinha não aguenta.</span></li>
+            <li><b>Estados desenhados</b>Sem sinal, carregando e erro dizem o que aconteceu, desde quando e o que fazer.<span class="why"><em>Por quê:</em> a interface legada não tinha esses estados.</span></li>
+            <li><b>Estado nunca só por cor</b>Ícone e rótulo em cada estado, como "▲ AT LIMIT" e "✓ IN RANGE".<span class="why"><em>Por quê:</em> a tela é lida na sala escura, sob o sol e de longe.</span></li>
             <li><b>Quatro telas para quatro perguntas</b>Circuits (onde está o problema), Parameters (o que eu mudo), History (o que aconteceu) e Reports (o que eu entrego).<span class="why"><em>Por quê:</em> o painel antigo tentava responder tudo numa tela só.</span></li>
           </ul>
         </div>
@@ -113,11 +114,10 @@
     </section>
     <section class="block" aria-labelledby="ia">
       <div class="cols">
-        <h2 id="ia">Desligar a IA, com atrito</h2>
+        <h2 id="ia">Desligar a IA</h2>
         <div class="prose">
-          <p class="lede">Uma ação que devolve dezoito parâmetros ao operador merece atrito.</p>
-          <p>O fluxo mostra o impacto antes do clique, pede o motivo, exige segurar para confirmar e devolve o controle à vista, um parâmetro por vez. Sem IA, a previsão não exibe número velho: mostra que não existe.</p>
-          <p>A confiança na IA se constrói com o botão de desligar. O operador confia no automático quando sabe como sair dele.</p>
+          <p class="lede">Desligar a IA devolve dezoito parâmetros ao operador.</p>
+          <p>O fluxo mostra o impacto antes do clique, pede o motivo e exige segurar para confirmar.</p>
         </div>
       </div>
     </section>
@@ -126,7 +126,7 @@
         <h2 id="sistema">O sistema por baixo</h2>
         <div class="prose">
           <p class="lede">Um único sistema de cor para três ambientes de luz.</p>
-          <p><strong>Claro</strong> para o escritório, <strong>Sol</strong> para o tablet em campo e <strong>Escuro</strong> para a sala de controle e o videowall. O Sol não é o claro com mais brilho: tem bordas mais grossas e um roxo mais fechado, para não sumir na luz. O contraste foi conferido contra a WCAG 2.1 AA.</p>
+          <p><strong>Claro</strong> para o escritório, <strong>Sol</strong> para o tablet em campo e <strong>Escuro</strong> para a sala de controle e o videowall. O Sol tem bordas mais grossas e um roxo mais fechado. O contraste foi conferido contra a WCAG 2.1 AA.</p>
         </div>
       </div>
     </section>
@@ -134,9 +134,9 @@
       <div class="cols">
         <h2 id="resultado">O resultado</h2>
         <div class="prose">
-          <p class="lede">Os operadores aprovaram a clareza e a objetividade do sistema.</p>
-          <p>Um nível acima, a gestão passou a comparar desempenho e qualidade entre operadores.</p>
-          <p>Mantive a marca e troquei a leitura: treze achados corrigidos, três temas para três ambientes de luz, seis estados desenhados e quatro telas novas.</p>
+          <p class="lede">Os operadores aprovaram a clareza do sistema.</p>
+          <p>A gestão passou a comparar desempenho e qualidade entre operadores.</p>
+          <p>Corrigi os treze problemas da auditoria e mantive a marca.</p>
         </div>
       </div>
     </section>
@@ -145,7 +145,7 @@
         <h2 id="aprendi">O que aprendi</h2>
         <div class="prose">
           <p class="lede">Por trás de uma interface crítica existe um ecossistema inteiro.</p>
-          <p>Este projeto me mostrou o tamanho do ecossistema operacional que existe por trás de uma tela num contexto como esse: maquinário, IA, turnos e gestão, todos dependendo do que ela mostra.</p>
+          <p>Maquinário, IA, turnos e gestão dependem do que a tela mostra.</p>
         </div>
       </div>
     </section>
@@ -153,7 +153,7 @@
       <div class="cols">
         <h2 id="prototipo">Experimente</h2>
         <div class="prose">
-          <p>O resultado é um protótipo navegável, com dados fictícios e interface em inglês, como no produto. Entre com "Start shift", siga o alarme da Home até o ajuste que o resolve, ou desligue a IA e veja o fluxo de confirmação. Os temas Claro, Sol e Escuro ficam em "Opções", no topo. Funciona em celular, tablet e desktop: no celular, a navegação vai para a barra de baixo e o ajuste abre como painel.</p>
+          <p>Versão navegável do painel, com dados fictícios e interface em inglês, como no produto. Entre com "Start shift" e siga o alarme até o ajuste que o resolve, ou desligue a IA e veja a confirmação. Os temas ficam em "Opções".</p>
           <p><a class="btn" href="../assets/prototipo/planta.html" target="_blank" rel="noopener">Abrir em tela cheia<span class="sr-only"> (abre em nova aba)</span></a></p>
         </div>
       </div>
@@ -162,7 +162,7 @@
       </div>
     </section>
     <div class="next">
-      <a href="open-flow-labs.html"><span class="k">Próximo case</span><span class="t" style="display:block">Um MVP enxuto para o mercado financeiro</span></a>
+      <a href="open-flow-labs.html"><span class="k">Próximo case</span><span class="t" style="display:block">Foco no esforço certo</span></a>
     </div>
   </div>
 </main>

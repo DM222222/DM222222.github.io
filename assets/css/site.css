@@ -146,9 +146,8 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
 .prose li b{display:block;color:#000;font-weight:500}
 .quote{font-size:clamp(1.3rem,2.6vw,2rem);line-height:1.25;letter-spacing:-.03em;font-weight:500;max-width:30ch}
 figure{margin:0}
-.depo blockquote{font-size:clamp(1.3rem,2.2vw,1.75rem);line-height:1.3;letter-spacing:-.025em;font-weight:500;color:#000;text-indent:-.42em}
-.depo figcaption{margin-top:1.5rem;font-size:.95rem;line-height:1.5}
-.depo figcaption b{color:#000;font-weight:500}
+.prose figure{margin-top:2rem}
+.prose figure .lede{margin-bottom:0}
 figure img{width:100%;height:auto;border:1px solid var(--line)}
 figcaption{font-size:.86rem;color:var(--muted);margin-top:.6rem}
 .figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:1.5rem}

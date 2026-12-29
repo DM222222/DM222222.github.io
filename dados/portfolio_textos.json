@@ -23,7 +23,6 @@
       }
     ],
     "fatos": [
-      "Mais de 5 anos em produto digital",
       "Publicidade e Propaganda, Anhembi Morumbi",
       "Certificação em UX Design, Digital House"
     ]
@@ -35,7 +34,7 @@
       "etiqueta": "Product Designer",
       "periodo": "2024 — 2025",
       "frase": "Previsibilidade e ação baseada em dados confiáveis",
-      "metrica": "Aponta o risco de SLA e recomenda onde redistribuir carga entre os 5 centros · em produção",
+      "metrica": "Aponta o risco de SLA e recomenda a ação · em produção em 5 centros",
       "slug": "torre-de-controle",
       "link": "cases/torre-de-controle.html",
       "poster": "assets/projects/capa-torre.webp?v=20261117",
@@ -45,10 +44,10 @@
     {
       "n": "02",
       "empresa": "Startup de IA (confidencial)",
-      "etiqueta": "UX/UI",
+      "etiqueta": "UX/UI Designer",
       "periodo": "2021 — 2023",
       "frase": "De uma interface legada a um sistema único para operação crítica",
-      "metrica": "Auditoria que virou especificação · UI coesa para operação crítica · um sistema, três temas",
+      "metrica": "Auditoria que virou especificação · um sistema, três temas",
       "nota": "Junta o antigo case 02 (redesenho) e 03 (inspect). Dentro do case: parte 1 inspect, parte 2 redesenho.",
       "slug": "painel-de-mineracao",
       "link": "cases/painel-de-mineracao.html",
@@ -59,7 +58,7 @@
     {
       "n": "03",
       "empresa": "Open Flow Labs",
-      "etiqueta": "User Research",
+      "etiqueta": "UX Researcher",
       "periodo": "2020 — 2021",
       "frase": "Foco no esforço certo",
       "metrica": "MVP que virou ecossistema, hoje na carteira de um fundo",
@@ -142,11 +141,11 @@
     "itens": [
       {
         "titulo": "Pessoas, processos e tecnologia",
-        "texto": "Olho a operação pelos três lados antes de desenhar a tela: quem decide e quem executa, como o trabalho flui hoje e quais sistemas sustentam o dado. A solução nasce onde os três se encontram."
+        "texto": "Antes de desenhar a tela, olho quem decide e quem executa, como o trabalho flui e quais sistemas sustentam o dado."
       },
       {
         "titulo": "Do discovery à entrega",
-        "texto": "Acompanho o produto da pesquisa à especificação para o time técnico, garantindo que a solução atenda aos objetivos de negócio e beneficie gente de verdade."
+        "texto": "Acompanho o produto da pesquisa à especificação, para que a solução atenda ao negócio e beneficie gente de verdade."
       },
       {
         "titulo": "Pesquisa com quem vive o problema",
@@ -154,14 +153,14 @@
       },
       {
         "titulo": "Dados que viram ação",
-        "texto": "Desenho produtos e serviços orientados pelos dados e minha missão é garantir que os mesmos não fiquem parados no gráfico: virem alerta, recomendação e próxima ação, com o usuário sempre no controle."
+        "texto": "Desenho produtos e serviços em que os dados viram alerta, recomendação e próxima ação, com o usuário sempre no controle."
       }
     ]
   },
   "contato_titulo": "Para falar de produto, dados e design.",
   "ia_processo": {
     "titulo": "IA no meu processo",
-    "intro": "Uso IA todos os dias para ganhar velocidade sem terceirizar o julgamento. A pesquisa, as escolhas de design e a decisão final continuam comigo.",
+    "intro": "Uso IA todos os dias para ganhar velocidade. A pesquisa, as escolhas de design e a decisão final continuam comigo.",
     "itens": [
       {
         "titulo": "Pesquisa e síntese",
@@ -177,7 +176,7 @@
       },
       {
         "titulo": "Sistemas agênticos",
-        "texto": "Em um projeto próprio, criei um sistema de agentes baseado em ontologia operacional: o vocabulário, as regras e as relações da operação orientam cada agente."
+        "texto": ""
       }
     ],
     "ferramentas": [
